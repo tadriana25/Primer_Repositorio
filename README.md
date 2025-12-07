@@ -1,2 +1,2 @@
 # Primer_Repositorio
-Reposlitorio de prueba
+Repositorio de prueba
